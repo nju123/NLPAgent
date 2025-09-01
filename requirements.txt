@@ -1,0 +1,9 @@
+transformers
+datasets
+accelerate
+bitsandbytes
+sentencepiece
+tiktoken
+einops
+transformers_stream_generator
+evaluate
